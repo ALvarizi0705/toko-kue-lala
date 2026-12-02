@@ -39,7 +39,6 @@ Database seeder telah menyediakan akun pengujian untuk setiap peran pengguna:
 | :--- | :--- | :--- | :--- | :--- |
 | **Pemilik** | `pemilik@tokokuelalala.id` | `081234567890` | `password` | Akses penuh, kelola akun staf, laporan penjualan & omset, pengaturan toko |
 | **Staf Kasir** | `kasir@tokokuelalala.id` | `081234567891` | `password` | Kasir POS (penjualan langsung), cetak struk/nota, verifikasi bukti transfer |
-| **Staf Produksi** | `produksi@tokokuelalala.id` | `081234567892` | `password` | Jadwal produksi dapur, monitoring pesanan diproses, kelola bahan baku |
 | **Pelanggan 1** | `pelanggan1@email.com` | `081298765432` | `password` | Pesan kue, upload bukti bayar, lacak status pesanan, riwayat belanja |
 | **Pelanggan 2** | `pelanggan2@email.com` | `081287654321` | `password` | Pesan kue, upload bukti bayar, lacak status pesanan, riwayat belanja |
 
